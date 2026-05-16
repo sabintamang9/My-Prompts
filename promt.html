@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Sabin's AI Prompt Library</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: white;
+            min-height: 100vh;
+            padding: 30px;
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        header h1 {
+            font-size: 40px;
+            color: #38bdf8;
+            margin-bottom: 10px;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 16px;
+        }
+
+        .container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: #1e293b;
+            border: 1px solid #334155;
+            border-radius: 18px;
+            padding: 22px;
+            transition: 0.3s;
+            box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            border-color: #38bdf8;
+        }
+
+        .card h2 {
+            color: #38bdf8;
+            margin-bottom: 12px;
+            font-size: 22px;
+        }
+
+        .card p {
+            color: #cbd5e1;
+            line-height: 1.6;
+            margin-bottom: 18px;
+            font-size: 15px;
+        }
+
+        button {
+            background: #38bdf8;
+            color: #0f172a;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+            transition: 0.3s;
+            width: 100%;
+        }
+
+        button:hover {
+            background: #0ea5e9;
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 40px;
+            color: #94a3b8;
+            font-size: 14px;
+        }
+
+        /* Mobile */
+        @media(max-width:600px) {
+            header h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Sabin's AI Prompt Library</h1>
+        <p>Professional AI Prompts for Smart Work 🚀</p>
+    </header>
+
+    <div class="container">
+
+        <!-- Card 1 -->
+        <div class="card">
+            <h2>CV Writing Prompt</h2>
+            <p>
+                Create a professional ATS-friendly CV for a beginner prompt engineer with modern formatting and strong
+                skills section.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+            <h2>Cover Letter Prompt</h2>
+            <p>
+                Write a professional cover letter for a Prompt Engineering job using simple English and highlighting AI
+                skills.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+            <h2>Social Media Prompt</h2>
+            <p>
+                Generate engaging Facebook and Instagram posts for a tech business using emojis and catchy captions.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+            <h2>Image AI Prompt</h2>
+            <p>
+                Create a realistic cinematic portrait with professional lighting, ultra details, and modern photography
+                style.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+            <h2>Marketing Prompt</h2>
+            <p>
+                Create a low-budget marketing strategy for a Nepal-based online course targeting students and
+                freelancers.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+            <h2>Business Prompt</h2>
+            <p>
+                Analyze a startup business and generate growth ideas, branding tips, and customer targeting strategies.
+            </p>
+            <button onclick="copyPrompt(this)">
+                Copy Prompt
+            </button>
+        </div>
+
+    </div>
+
+    <footer>
+        © 2026 Sabin's AI Prompt Library | Made with ❤️
+    </footer>
+
+    <script>
+        function copyPrompt(button) {
+
+            const promptText =
+                button.parentElement.querySelector("p").innerText;
+
+            navigator.clipboard.writeText(promptText);
+
+            button.innerText = "Copied ✅";
+
+            setTimeout(() => {
+                button.innerText = "Copy Prompt";
+            }, 2000);
+        }
+    </script>
+
+</body>
+
+</html>
